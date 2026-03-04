@@ -1,0 +1,303 @@
+div.ts-v5-isolated {
+    padding: 20px;
+    max-width: 1920px;
+    margin: 0 auto;
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    color: #333;
+}
+
+/* Filter Area */
+div.ts-v5-isolated .filters {
+    background-color: #fff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+div.ts-v5-isolated .filters-logo {
+    flex-shrink: 0;
+    padding-right: 24px;
+    border-right: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+div.ts-v5-isolated .filters-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+    flex-grow: 1;
+}
+
+div.ts-v5-isolated .filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+div.ts-v5-isolated .filter-label {
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+}
+
+div.ts-v5-isolated .filter-select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 13px;
+    color: #333;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s;
+    height: 36px;
+}
+
+div.ts-v5-isolated .filter-select:hover {
+    border-color: #e74c3c;
+}
+
+/* Rows */
+div.ts-v5-isolated .row {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+div.ts-v5-isolated .row-1 {
+    grid-template-columns: 3fr 3fr 4fr;
+    grid-template-rows: auto auto;
+}
+
+div.ts-v5-isolated .row-3 {
+    grid-template-columns: 3fr 3fr 4fr;
+}
+
+/* Map card spans two rows */
+div.ts-v5-isolated .card.map-card {
+    grid-row: span 2;
+}
+
+/* Card */
+div.ts-v5-isolated .card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+div.ts-v5-isolated .card-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+div.ts-v5-isolated .card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+div.ts-v5-isolated .card-body {
+    padding: 16px 20px;
+    flex-grow: 1;
+}
+
+/* KPI Section */
+div.ts-v5-isolated .kpi-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #fff 100%);
+    border-radius: 6px;
+}
+
+div.ts-v5-isolated .kpi-item {
+    text-align: center;
+}
+
+div.ts-v5-isolated .kpi-label {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+div.ts-v5-isolated .kpi-value {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+div.ts-v5-isolated .sales-color {
+    color: #e74c3c;
+}
+
+div.ts-v5-isolated .behavior-color {
+    color: #27ae60;
+}
+
+div.ts-v5-isolated .vet-color {
+    color: #f1c40f;
+}
+
+div.ts-v5-isolated .market-color {
+    color: #3498db;
+}
+
+div.ts-v5-isolated .trend {
+    display: inline-flex;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+div.ts-v5-isolated .trend.up {
+    color: #27ae60;
+}
+
+div.ts-v5-isolated .trend.down {
+    color: #e74c3c;
+}
+
+/* Chart Container */
+div.ts-v5-isolated .chart-container {
+    width: 100%;
+    height: 220px;
+}
+
+div.ts-v5-isolated .chart-container.map {
+    height: 480px;
+}
+
+/* Table */
+div.ts-v5-isolated .data-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+div.ts-v5-isolated .data-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+div.ts-v5-isolated .data-table th {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 12px 8px;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: left;
+}
+
+div.ts-v5-isolated .data-table td {
+    padding: 10px 8px;
+    font-size: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+div.ts-v5-isolated tr:hover {
+    background-color: #f8f9fa;
+}
+
+div.ts-v5-isolated .rank-badge {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    text-align: center;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+div.ts-v5-isolated .rank-1 {
+    background-color: #f1c40f;
+    color: #fff;
+}
+
+div.ts-v5-isolated .rank-2 {
+    background-color: #95a5a6;
+    color: #fff;
+}
+
+div.ts-v5-isolated .rank-3 {
+    background-color: #cd7f32;
+    color: #fff;
+}
+
+div.ts-v5-isolated .rank-other {
+    background-color: #ecf0f1;
+    color: #666;
+}
+
+/* Card Actions */
+div.ts-v5-isolated .card-actions {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+div.ts-v5-isolated .filter-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+    color: #666;
+    background-color: #f5f7fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+div.ts-v5-isolated .filter-btn:hover {
+    background-color: #e9ecef;
+    border-color: #e74c3c;
+}
+
+div.ts-v5-isolated .filter-btn.active {
+    background-color: #e74c3c;
+    color: #fff;
+    border-color: #e74c3c;
+}
+
+div.ts-v5-isolated .card-filter {
+    padding: 2px 8px !important;
+    font-size: 12px !important;
+    height: 28px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #333;
+    background-color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    div.ts-v5-isolated .row-1 {
+        grid-template-columns: 1fr;
+    }
+
+    div.ts-v5-isolated .row-3 {
+        grid-template-columns: 1fr;
+    }
+
+    div.ts-v5-isolated .card.map-card {
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 1200px) {
+    div.ts-v5-isolated .filters-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

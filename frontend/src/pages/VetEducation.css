@@ -1,0 +1,297 @@
+/* VetEducation.css - 隔离样式 */
+
+.ve-v1-isolated {
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Container */
+.ve-v1-isolated .container {
+    padding: 20px;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Filters */
+.ve-v1-isolated .filters {
+    background-color: #fff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.ve-v1-isolated .filters-logo {
+    flex-shrink: 0;
+    padding-right: 24px;
+    border-right: 1px solid #eee;
+}
+
+.ve-v1-isolated .filters-grid-wrapper {
+    flex-grow: 1;
+}
+
+.ve-v1-isolated .filters-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.ve-v1-isolated .filters-grid:last-child {
+    margin-bottom: 0;
+}
+
+.ve-v1-isolated .filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.ve-v1-isolated .filter-label {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+.ve-v1-isolated .filter-select {
+    padding: 4px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #333;
+    background-color: #fff;
+    cursor: pointer;
+    height: 28px;
+}
+
+/* Cards & Grid */
+.ve-v1-isolated .row {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.ve-v1-isolated .row-1 {
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.ve-v1-isolated .row-2 {
+    grid-template-columns: 3fr 3fr 4fr;
+}
+
+.ve-v1-isolated .row-3 {
+    grid-template-columns: 1fr;
+}
+
+.ve-v1-isolated .card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+}
+
+.ve-v1-isolated .card-header {
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ve-v1-isolated .card-title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.ve-v1-isolated .card-body {
+    padding: 16px 20px;
+}
+
+/* KPI Sections */
+.ve-v1-isolated .edu-kpis {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.ve-v1-isolated .edu-kpi-item {
+    text-align: left;
+}
+
+.ve-v1-isolated .kpi-val {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 2px 0;
+}
+
+.ve-v1-isolated .kpi-label {
+    font-size: 11px;
+    color: #666;
+}
+
+.ve-v1-isolated .kpi-compare {
+    font-size: 10px;
+    color: #999;
+}
+
+/* Progress Bar */
+.ve-v1-isolated .progress-container {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fcfcfc;
+    padding: 6px 0;
+}
+
+.ve-v1-isolated .progress-label-box {
+    display: flex;
+    flex-direction: column;
+    min-width: 50px;
+}
+
+.ve-v1-isolated .progress-bar-bg {
+    flex-grow: 1;
+    height: 8px;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.ve-v1-isolated .progress-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+}
+
+.ve-v1-isolated .progress-val-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 60px;
+}
+
+.ve-v1-isolated .progress-text {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+.ve-v1-isolated .progress-compare {
+    font-size: 10px;
+    color: #999;
+}
+
+/* Colors */
+.ve-v1-isolated .red-theme {
+    color: #e74c3c !important;
+}
+
+.ve-v1-isolated .red-bg {
+    background-color: #e74c3c !important;
+}
+
+.ve-v1-isolated .orange-theme {
+    color: #f39c12 !important;
+}
+
+.ve-v1-isolated .orange-bg {
+    background-color: #f39c12 !important;
+}
+
+.ve-v1-isolated .green-theme {
+    color: #27ae60 !important;
+}
+
+.ve-v1-isolated .green-bg {
+    background-color: #27ae60 !important;
+}
+
+.ve-v1-isolated .trend-up {
+    color: #27ae60 !important;
+}
+
+.ve-v1-isolated .trend-down {
+    color: #e74c3c !important;
+}
+
+.ve-v1-isolated .chart-box {
+    height: 180px;
+    width: 100%;
+}
+
+/* 图表上方内联操作区域 */
+.ve-v1-isolated .chart-actions-inline {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 5px;
+    padding-right: 5px;
+}
+
+.ve-v1-isolated .chart-actions-inline .filter-btn {
+    padding: 2px 8px;
+    font-size: 10px;
+}
+
+.ve-v1-isolated .eff-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Table */
+.ve-v1-isolated .data-table-wrapper {
+    overflow-x: auto;
+}
+
+.ve-v1-isolated .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.ve-v1-isolated .data-table thead th {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 10px 5px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ve-v1-isolated .data-table tbody td {
+    padding: 8px 5px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.ve-v1-isolated .data-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.ve-v1-isolated .total-row {
+    background-color: #fef5f5;
+    font-weight: bold;
+}
+
+/* Filter Buttons */
+.ve-v1-isolated .filter-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+    color: #666;
+    background-color: #f5f7fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.ve-v1-isolated .filter-btn.active {
+    background-color: #e74c3c;
+    color: #fff;
+    border-color: #e74c3c;
+}

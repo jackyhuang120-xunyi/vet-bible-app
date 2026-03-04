@@ -1,0 +1,289 @@
+/* 严格隔离的 CSS 命名空间 */
+div.se-v5-isolated {
+    padding: 20px;
+    max-width: 1920px;
+    margin: 0 auto;
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header/Tabs are usually global, but let's focus on page content */
+
+/* Filters */
+div.se-v5-isolated .filters {
+    background-color: #fff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+div.se-v5-isolated .filters-logo {
+    flex-shrink: 0;
+    padding-right: 24px;
+    border-right: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+div.se-v5-isolated .filters-grid-wrapper {
+    flex-grow: 1;
+}
+
+div.se-v5-isolated .filters-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+div.se-v5-isolated .filters-grid:last-child {
+    margin-bottom: 0;
+}
+
+div.se-v5-isolated .filter-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+div.se-v5-isolated .filter-label {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+div.se-v5-isolated .filter-select {
+    padding: 4px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 12px;
+    color: #333;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.3s;
+    height: 32px;
+}
+
+div.se-v5-isolated .filter-select:hover {
+    border-color: #e74c3c;
+}
+
+/* Card */
+div.se-v5-isolated .card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+div.se-v5-isolated .card-header {
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+}
+
+div.se-v5-isolated .card-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+div.se-v5-isolated .card-body {
+    padding: 16px 20px;
+}
+
+/* Rows */
+div.se-v5-isolated .row {
+    margin-bottom: 20px;
+}
+
+div.se-v5-isolated .row-grid-main {
+    display: grid;
+    grid-template-columns: 3fr 3fr 4fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+}
+
+div.se-v5-isolated .card.map-card {
+    grid-row: span 2;
+}
+
+/* Module Specifics */
+div.se-v5-isolated .kpi-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+div.se-v5-isolated .kpi-side {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 130px;
+}
+
+div.se-v5-isolated .kpi-block {
+    text-align: left;
+}
+
+div.se-v5-isolated .kpi-label {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 2px;
+}
+
+div.se-v5-isolated .kpi-value {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+div.se-v5-isolated .red-theme {
+    color: #e74c3c;
+}
+
+div.se-v5-isolated .orange-theme {
+    color: #f39c12;
+}
+
+div.se-v5-isolated .green-theme {
+    color: #27ae60;
+}
+
+div.se-v5-isolated .gauge-container {
+    width: 160px;
+    height: 160px;
+}
+
+div.se-v5-isolated .trend-mini-chart {
+    height: 160px;
+}
+
+div.se-v5-isolated .map-container {
+    height: 520px;
+}
+
+/* Row 3 - Display Gauges */
+div.se-v5-isolated .display-gauges-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+div.se-v5-isolated .display-gauge-item {
+    text-align: center;
+}
+
+div.se-v5-isolated .display-gauge-chart {
+    height: 110px;
+}
+
+div.se-v5-isolated .display-gauge-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: -5px;
+}
+
+/* Utilities */
+div.se-v5-isolated .trend-up {
+    color: #27ae60;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+div.se-v5-isolated .trend-down {
+    color: #e74c3c;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Filter Buttons */
+div.se-v5-isolated .card-actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+div.se-v5-isolated .filter-btn {
+    padding: 4px 12px;
+    font-size: 12px;
+    color: #666;
+    background-color: #f5f7fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+div.se-v5-isolated .filter-btn.active {
+    background-color: #e74c3c;
+    color: #fff;
+    border-color: #e74c3c;
+}
+
+div.se-v5-isolated .card-filter {
+    height: 28px;
+    font-size: 11px;
+    padding: 0 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Table */
+div.se-v5-isolated .data-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+div.se-v5-isolated .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+div.se-v5-isolated .data-table thead th {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 12px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-weight: 500;
+}
+
+div.se-v5-isolated .data-table tbody td {
+    padding: 10px 8px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    color: #444;
+}
+
+div.se-v5-isolated .data-table tr:hover {
+    background-color: #f8f9fa;
+}
+
+div.se-v5-isolated .data-table tr.total-row {
+    background-color: #fef5f5;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+    div.se-v5-isolated .row-grid-main {
+        grid-template-columns: 1fr;
+    }
+
+    div.se-v5-isolated .card.map-card {
+        grid-row: auto;
+    }
+}
